@@ -1,0 +1,7 @@
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+  background:#121212;
+  color:#fff;
+  font-family: Inter, Arial, sans-serif;
+}
+a { color: inherit; }
